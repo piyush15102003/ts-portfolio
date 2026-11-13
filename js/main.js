@@ -365,49 +365,10 @@ document.documentElement.classList.add('js-ready');
       });
     }
 
-    GALLERY_CARDS.forEach((card, i) => {
-      const wrap = document.createElement('div');
-      wrap.className = 'frame-card';
-
-      const seal = document.createElement('button');
-      seal.type = 'button';
-      seal.className = 'frame-seal';
-
-      const no = document.createElement('span');
-      no.className = 'frame-no';
-      no.textContent = card.no;
-
-      const label = document.createElement('span');
-      label.className = 'frame-label';
-      label.textContent = card.label;
-
-      const develop = document.createElement('span');
-      develop.className = 'frame-develop';
-      develop.textContent = '[ develop ♪ ]';
-
-      seal.append(no, label, develop);
-
-      const revealed = document.createElement('div');
-      revealed.className = 'frame-revealed';
-      revealed.hidden = true;
-      const img = document.createElement('img');
-      img.alt = card.alt;
-      img.decoding = 'async';
-      if (card.pos) img.style.objectPosition = card.pos;
-      const cap = document.createElement('span');
-      cap.className = 'frame-caption';
-      cap.textContent = card.label;
-      revealed.append(img, cap);
-
-      seal.addEventListener('click', () => {
-        if (gallerySoundOn) playNote(i);
-        if (!img.src) img.src = card.src; // load only on develop
-        wrap.classList.add('is-revealed');
-        revealed.hidden = false;
+    grid.querySelectorAll('[data-note]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        if (gallerySoundOn) playNote(Number(btn.dataset.note));
       });
-
-      wrap.append(seal, revealed);
-      grid.appendChild(wrap);
     });
   }
 

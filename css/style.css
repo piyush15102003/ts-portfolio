@@ -690,3 +690,11 @@ kbd {
   }
   .status-bar, .back-to-top, .shell-overlay, .sound-toggle, .ambient-toggle { display: none; }
 }
+
+/* ---- Frames: photos shown by default ---- */
+figure.frame-card { margin: 0; overflow: hidden; }
+.frame-photo { display: block; width: 100%; height: 100%; padding: 0; border: 0; background: none; cursor: pointer; }
+.frame-photo img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .4s ease; }
+.frame-photo:hover img, .frame-photo:focus-visible img { transform: scale(1.03); }
+.frame-photo:focus-visible { outline: 3px solid var(--ink); outline-offset: -3px; }
+@media (prefers-reduced-motion: reduce) { .frame-photo img { transition: none; } }
