@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Piyush Pandey: full-stack TypeScript engineer. Next.js, Node.js, PostgreSQL. Builder of getHaziri (offline-first multi-tenant PWA) and Voxprep (AI mock interviews).">
+  <meta name="author" content="Piyush Pandey">
+  <meta property="og:title" content="Piyush Pandey | Full-stack TypeScript">
+  <meta property="og:description" content="Ships products end to end: Next.js, Node.js, PostgreSQL. Offline-first PWAs, AI products, production auth.">
+  <meta property="og:type" content="website">
+  <title>Piyush Pandey | Full-stack TypeScript</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect fill='%231a1a1a' rx='16' width='100' height='100'/><text x='50' y='68' font-size='52' font-family='monospace' font-weight='700' fill='%23f3f2f2' text-anchor='middle'>P</text></svg>">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <div class="page-frame">
+
+    <div class="status-bar">
+      <span>Piyush Pandey — full-stack TypeScript</span>
+      <span>Available now · Noida / remote</span>
+      <span>press <kbd>~</kbd> for shell</span>
+      <button type="button" class="ambient-toggle" id="ambient-toggle" aria-pressed="false">[ ambient: off ]</button>
+    </div>
+
+    <header class="hero" id="hero">
+      <h1 class="hero-heading">
+        <span id="typed-hero" data-text="I ship the whole product.\nNext.js, Node, Postgres."></span><span class="cursor-blink" aria-hidden="true"></span>
+      </h1>
+      <noscript>
+        <h1 class="hero-heading">I ship the whole product.<br>Next.js, Node, Postgres.</h1>
+      </noscript>
+      <p class="hero-copy">I build products end to end in TypeScript, from the database policy to the button. <a href="#haziri">getHaziri</a> is an offline-first attendance app in pilot with event crews; <a href="#voxprep">Voxprep</a> runs AI mock interviews grounded in real interview reports. Before that I spent 1.5 years on production fintech backends, where I was the sole author of the authentication service. Available now.</p>
+      <div class="hero-cta">
+        <a href="#products" class="btn btn-primary">See the products →</a>
+        <a href="assets/resume.pdf" class="btn btn-secondary" download>↓ resume.pdf</a>
+      </div>
+    </header>
+
+    <main id="main-content">
+
+      <section id="products" class="section" aria-labelledby="products-heading">
+        <h2 id="products-heading" class="section-heading">Products, in TypeScript</h2>
+        <p class="section-note">What I built, and the problem each one is for. Live links where there's a live app.</p>
+        <div class="ts-products reveal">
+          <article id="haziri" class="ts-product">
+            <div>
+              <p class="eyebrow">getHaziri · pilot</p>
+              <h3 class="card-title">Attendance for event crews, built to work with no signal</h3>
+              <p class="card-copy">Event companies staff hundreds of people for a single day, and attendance still happens on paper at a venue gate with no network. getHaziri is an offline-first, multi-tenant PWA: the on-site coordinator marks attendance offline and it syncs when the phone reconnects.</p>
+              <ul class="ts-stack" aria-label="Stack"><li>Next.js</li><li>TypeScript</li><li>Supabase</li><li>PostgreSQL RLS</li><li>Serwist PWA</li><li>IndexedDB</li><li>Cloudflare</li></ul>
+              <ul class="ts-facts">
+                <li>Three role-based apps in one codebase: platform admin, company, on-site coordinator</li>
+                <li>Tenant isolation enforced in the database: 64 Row-Level Security policies across 14 migrations</li>
+                <li>IndexedDB sync queue with a connectivity monitor; marks survive airplane mode</li>
+                <li>Rosters, approvals, billing and Excel exports for the company side</li>
+              </ul>
+              <p class="ts-links"><a href="mailto:piyushpandey1510@outlook.com?subject=getHaziri%20demo" target="_blank" rel="noopener noreferrer">code is private, demo on request</a></p>
+            </div>
+            <div class="demo-slot" data-video="" data-title="Attendance for event crews, built to work with no signal"></div>
+          </article>
+          <article id="voxprep" class="ts-product">
+            <div>
+              <p class="eyebrow">Voxprep · live</p>
+              <h3 class="card-title">AI mock interviews grounded in real interview reports</h3>
+              <p class="card-copy">Generic interview bots ask generic questions. Voxprep grounds every question in 4,500+ real interview questions scraped from 5 public sources, then runs the interview like a panel would.</p>
+              <ul class="ts-stack" aria-label="Stack"><li>Next.js</li><li>TypeScript</li><li>Node.js</li><li>Express</li><li>Supabase</li><li>LLM APIs</li><li>Monaco</li></ul>
+              <ul class="ts-facts">
+                <li>Adaptive difficulty and a 3-persona panel interview, with streamed responses</li>
+                <li>In-browser Monaco editor running 7 languages in a sandbox</li>
+                <li>Per-question replay: your answer next to an ideal one, missed concepts, topic heatmap</li>
+              </ul>
+              <p class="ts-links"><a href="https://prep-ai-puce.vercel.app" target="_blank" rel="noopener noreferrer">try it live →</a></p>
+            </div>
+            <div class="demo-slot" data-video="" data-title="AI mock interviews grounded in real interview reports"></div>
+          </article>
+          <article id="whatsapp-bot" class="ts-product">
+            <div>
+              <p class="eyebrow">whatsapp-order-bot · open source</p>
+              <h3 class="card-title">Take orders over WhatsApp, without double-charging anyone</h3>
+              <p class="card-copy">Small food businesses already take orders on WhatsApp, by hand. This is the backend that does it properly with the WhatsApp Business Cloud API.</p>
+              <ul class="ts-stack" aria-label="Stack"><li>TypeScript</li><li>Express</li><li>Zod</li><li>Vitest</li><li>LLM function calling</li></ul>
+              <ul class="ts-facts">
+                <li>Verified webhooks and idempotent message handling, because WhatsApp retries deliveries</li>
+                <li>Interactive flow: menu list → order summary → Confirm/Cancel buttons</li>
+                <li>LLM order parser behind an interface, with a deterministic fallback when the model is down</li>
+              </ul>
+              <p class="ts-links"><a href="https://github.com/piyush15102003/whatsapp-order-bot" target="_blank" rel="noopener noreferrer">github →</a></p>
+            </div>
+            <div class="demo-slot" data-video="" data-title="Take orders over WhatsApp, without double-charging anyone"></div>
+          </article>
+          <article id="finn-sdk" class="ts-product">
+            <div>
+              <p class="eyebrow">finn-voice-sdk · open source</p>
+              <h3 class="card-title">The SDK a voice-AI API was missing</h3>
+              <p class="card-copy">Finn publishes a full REST reference but no SDK in any language. This wraps it as documented, with zero runtime dependencies.</p>
+              <ul class="ts-stack" aria-label="Stack"><li>TypeScript</li><li>Node 18+</li><li>Vitest</li><li>HMAC</li></ul>
+              <ul class="ts-facts">
+                <li>Idempotency-Key on every write; Retry-After-aware backoff on 429/5xx</li>
+                <li>Cursor pagination and a typed error envelope</li>
+                <li>Webhook signature verification plus a drop-in Express handler</li>
+              </ul>
+              <p class="ts-links"><a href="https://github.com/piyush15102003/finn-voice-sdk" target="_blank" rel="noopener noreferrer">github →</a></p>
+            </div>
+            <div class="demo-slot" data-video="" data-title="The SDK a voice-AI API was missing"></div>
+          </article>
+          <article id="life-os" class="ts-product">
+            <div>
+              <p class="eyebrow">Life OS · live</p>
+              <h3 class="card-title">A daily logger that never needs a server</h3>
+              <p class="card-copy">A personal logger I use on my phone: offline-first, no account, no backend. All data stays on the device.</p>
+              <ul class="ts-stack" aria-label="Stack"><li>Next.js 15</li><li>TypeScript strict</li><li>Dexie / IndexedDB</li><li>Framer Motion</li><li>Tailwind</li></ul>
+              <ul class="ts-facts">
+                <li>Installable PWA, works fully offline</li>
+                <li>Local-first storage in IndexedDB through Dexie</li>
+              </ul>
+              <p class="ts-links"><a href="https://life-os-lime.vercel.app" target="_blank" rel="noopener noreferrer">try it live →</a></p>
+            </div>
+            <div class="demo-slot" data-video="" data-title="A daily logger that never needs a server"></div>
+          </article>
+        </div>
+      </section>
+
+      <!-- paid work -->
+      <section id="paid-work" class="section" aria-labelledby="paid-work-heading">
+        <h2 id="paid-work-heading" class="section-heading">Paid work, before this (Java)</h2>
+        <p class="section-note">Production backend in Java and Spring Boot. Why it matters here: auth, multi-tenancy and API contracts are the same problems in any language.</p>
+        <div class="paid-work-grid reveal">
+          <div class="paid-work-card">
+            <p class="paid-work-dates">Oct 2025 – Jun 2026</p>
+            <p class="paid-work-role">Investlytics — Software Engineer</p>
+            <p class="paid-work-desc">25+ REST APIs across a 10-microservice platform in Java 21 and Spring Boot. Sole author of the Identity &amp; Authentication service — JWT, RBAC, request validation — handling all production auth. Drove the restructure onto hexagonal architecture, moved inter-service calls to Kafka, and designed schema-per-tenant Postgres isolation. Company ceased operations Jun 2026.</p>
+          </div>
+          <div class="paid-work-card">
+            <p class="paid-work-dates">Apr 2025 – Sep 2025</p>
+            <p class="paid-work-role">Oscillate Technologies — Java Developer</p>
+            <p class="paid-work-desc">Built the Investlytics platform backend under the Oscillate engagement; Investlytics hired me directly in Oct 2025 to keep working on the same product. Zerodha trading APIs end-to-end and MF Star NAV integration, behind a JWT + RBAC module.</p>
+          </div>
+          <div class="paid-work-card">
+            <p class="paid-work-dates">Jan 2025 – Mar 2025</p>
+            <p class="paid-work-role">ValenceWare — Backend Intern</p>
+            <p class="paid-work-desc">Spring Boot REST APIs with JWT auth and Hibernate across 3 production microservices. Resolved 15+ API contract issues with a distributed 4-person frontend team, asynchronously.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- gallery moment -->
+      <section id="frames" class="section" aria-labelledby="frames-heading">
+        <div class="section-head-row">
+          <h2 id="frames-heading" class="section-heading">Undeveloped</h2>
+          <button type="button" class="sound-toggle" id="frames-sound-toggle" aria-pressed="true">[ sound: on ]</button>
+        </div>
+        <p class="section-note">Five frames, blank until you click. Each develops a photo and plays one note — five in order is a phrase.</p>
+        <div class="frames-grid reveal" id="frames-grid"></div>
+      </section>
+
+      <!-- guestbook -->
+      <section id="guestbook" class="section" aria-labelledby="guestbook-heading">
+        <h2 id="guestbook-heading" class="section-heading">Say hi</h2>
+        <p class="section-note">Private guestbook — goes to me, not published. If you've got a lead, a question, or a code review you want to argue about, this reaches me.</p>
+        <form class="guestbook-form reveal" id="guestbook-form">
+          <label for="gb-name" class="sr-only">Your name</label>
+          <input type="text" id="gb-name" name="name" placeholder="name" class="guestbook-input">
+          <label for="gb-msg" class="sr-only">Your message</label>
+          <textarea id="gb-msg" name="message" placeholder="message" rows="3" class="guestbook-input"></textarea>
+          <button type="submit" class="btn btn-primary">Send, privately</button>
+          <p class="guestbook-sent" id="guestbook-sent" hidden>sent — thank you.</p>
+        </form>
+      </section>
+
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-col">
+        <p class="eyebrow">Reach me</p>
+        <p class="footer-links">
+          <a href="mailto:piyushpandey1510@outlook.com">piyushpandey1510@outlook.com</a><br>
+          <a href="https://github.com/piyush15102003" target="_blank" rel="noopener noreferrer">github</a><br>
+          <a href="https://linkedin.com/in/piyushpandey-948a95230" target="_blank" rel="noopener noreferrer">linkedin</a>
+        </p>
+      </div>
+      <div class="footer-col footer-col-invert">
+        <p class="footer-cta-heading">Building in TypeScript?</p>
+        <p class="footer-cta-copy">A 20-minute call beats a cover letter.</p>
+        <a href="mailto:piyushpandey1510@outlook.com" class="btn btn-invert">Write to me →</a>
+      </div>
+    </footer>
+
+  </div>
+
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top">[ ↑ top ]</button>
+
+  <!-- shell overlay -->
+  <div class="shell-overlay" id="shell-overlay" hidden>
+    <div class="shell-backdrop" id="shell-backdrop"></div>
+    <div class="shell-window" role="dialog" aria-modal="true" aria-label="Command shell">
+      <div class="shell-titlebar">
+        <span>piyush@portfolio — shell</span><span>esc to close</span>
+      </div>
+      <div class="shell-scrollback" id="shell-scrollback" role="log" aria-live="polite" aria-relevant="additions"></div>
+      <form class="shell-form" id="shell-form">
+        <span class="shell-prompt">$</span>
+        <label for="shell-input" class="sr-only">Shell command input</label>
+        <input type="text" id="shell-input" class="shell-input" autocomplete="off" autocapitalize="off" spellcheck="false">
+      </form>
+    </div>
+  </div>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
