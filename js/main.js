@@ -344,7 +344,7 @@ document.documentElement.classList.add('js-ready');
      ============================================ */
 
   const GALLERY_CARDS = [
-    { no: 'FRAME 01', label: 'chalk, a full board, and a room that stayed', src: 'assets/frames/frame-01.webp', alt: 'Piyush teaching at a chalk-covered blackboard in front of a classroom' },
+    { no: 'FRAME 01', label: 'chalk, a full board, and a room that stayed', src: 'assets/frames/frame-01.webp', pos: '80% center', alt: 'Piyush teaching at a chalk-covered blackboard in front of a classroom' },
     { no: 'FRAME 02', label: 'the river, through the trees', src: 'assets/frames/frame-02.webp', alt: 'A turquoise river seen from a hillside through bare and leafy trees' },
     { no: 'FRAME 03', label: 'towers, looking straight up at night', src: 'assets/frames/frame-03.webp', alt: 'Lit residential towers framing a night sky with a bright light flare' },
     { no: 'FRAME 04', label: 'New Delhi, the market at full volume', src: 'assets/frames/frame-04.webp', alt: 'Black-and-white photo of a crowded New Delhi market street' },
@@ -393,6 +393,7 @@ document.documentElement.classList.add('js-ready');
       const img = document.createElement('img');
       img.alt = card.alt;
       img.decoding = 'async';
+      if (card.pos) img.style.objectPosition = card.pos;
       const cap = document.createElement('span');
       cap.className = 'frame-caption';
       cap.textContent = card.label;
