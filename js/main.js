@@ -218,28 +218,57 @@ document.documentElement.classList.add('js-ready');
      Add new dates here as they happen.
      ============================================ */
 
+  // Generated from GitHub PR history (opened or merged dates). Regenerate, don't hand-edit.
   const CONTRIB_DATES = [
-    '2026-08-31', // Adyen adyen-java-api-library #2057
-    '2026-09-02', // InterFax interfax-java #45
-    '2026-09-03', // Autodesk Forge #65, Infor ion-api-sdk #22
-    '2026-09-17', // Mirantis cri-dockerd #578
-    '2026-09-21', // TROLIE spec #271, diconium kebab-krafter #28
-    '2026-09-23', // TROLIE spec #271 merged
-    '2026-09-24', // ClickHouse clickhouse-java #3146
-    '2026-09-29', // Turso #9412, #9414
-    '2026-09-30', // ClickHouse clickhouse-java #3171 merged
+    '2026-08-31',
+    '2026-09-02',
+    '2026-09-03',
+    '2026-09-17',
+    '2026-09-21',
+    '2026-09-23',
+    '2026-09-24',
+    '2026-09-29',
+    '2026-09-30',
+    '2026-10-01',
+    '2026-10-04',
+    '2026-10-08',
+    '2026-10-27',
+    '2026-10-28',
+    '2026-11-01',
+    '2026-11-02',
+    '2026-11-04',
+    '2026-11-15',
+    '2026-11-17',
+    '2026-11-20',
+    '2026-11-29',
+    '2026-12-10',
+    '2026-12-12',
   ];
 
   const CONTRIB_NOTES = {
-    '2026-08-31': 'Adyen Java SDK — PR #2057 opened',
-    '2026-09-02': 'InterFax — sendFax overload, PR #45 opened',
-    '2026-09-03': 'Autodesk Forge PR #65 and Infor ION SDK PR #22 opened',
-    '2026-09-17': 'Mirantis cri-dockerd — PR #578 opened',
-    '2026-09-21': 'TROLIE spec PR #271 and kebab-krafter PR #28 opened',
-    '2026-09-23': 'TROLIE spec PR #271 merged',
-    '2026-09-24': 'ClickHouse clickhouse-java — PR #3146 opened',
-    '2026-09-29': 'Turso simulator — PRs #9412 and #9414 opened',
-    '2026-09-30': 'ClickHouse JDBC driver — PR #3171 merged',
+    '2026-08-31': 'Adyen Java SDK #2057 opened',
+    '2026-09-02': 'InterFax #44 opened; InterFax #45 opened',
+    '2026-09-03': 'Autodesk Forge #65 opened; Infor ION SDK #22 opened',
+    '2026-09-17': 'cri-dockerd #578 opened',
+    '2026-09-21': 'TROLIE spec #271 opened; kebab-krafter #28 opened',
+    '2026-09-23': 'TROLIE spec #271 merged',
+    '2026-09-24': 'ClickHouse JDBC #3146 opened',
+    '2026-09-29': 'Turso #9412 opened; Turso #9414 opened',
+    '2026-09-30': 'ClickHouse JDBC #3171 merged; ClickHouse JDBC #3171 opened',
+    '2026-10-01': 'ClickHouse JDBC #3146 merged',
+    '2026-10-04': 'Intuit QuickBooks SDK #254 opened',
+    '2026-10-08': 'ClickHouse JDBC #3194 opened',
+    '2026-10-27': 'ClickHouse JDBC #3194 merged',
+    '2026-10-28': 'Turso #9412 merged',
+    '2026-11-01': 'ClickHouse JDBC #3282 opened',
+    '2026-11-02': 'ClickHouse JDBC #3282 merged',
+    '2026-11-04': 'ClickHouse JDBC #3294 opened',
+    '2026-11-15': 'ClickHouse JDBC #3352 opened',
+    '2026-11-17': 'ClickHouse JDBC #3294 merged; ClickHouse JDBC #3352 merged',
+    '2026-11-20': 'ClickHouse JDBC #3398 opened',
+    '2026-11-29': 'Apache DataFusion #27837 opened; Meilisearch LMDB #6 opened',
+    '2026-12-10': 'ClickHouse JDBC #3668 opened',
+    '2026-12-12': 'Apache Iceberg (Rust) #3929 opened; Kill Bill #2386 opened',
   };
 
   const LEDGER_DAYS = 60;
@@ -279,6 +308,12 @@ document.documentElement.classList.add('js-ready');
      ============================================ */
 
   const POSTS = [
+    { date: '12-12', tag: 'BUILD', title: "Apache Iceberg (Rust): return an error instead of panicking on malformed partition bounds. Kill Bill: replace shiro-ehcache3 with an in-house cache adapter." },
+    { date: '12-10', tag: 'BUILD', title: "ClickHouse JDBC #3668: read DateTime64 and Time64 with no precision as precision 3." },
+    { date: '11-29', tag: 'BUILD', title: "Apache DataFusion: tell apart table-function scans with different arguments. LMDB: backport a mutex-leak fix." },
+    { date: '11-17', tag: 'BUILD', title: "ClickHouse merged #3294 and #3352 — rows lost at Native block boundaries, and INSERT targets the parser dropped." },
+    { date: '11-02', tag: 'BUILD', title: "ClickHouse merged #3282 — disable_frameworks_detection becomes a driver property." },
+    { date: '10-27', tag: 'BUILD', title: "ClickHouse merged #3194 — reject a non-array value instead of silently writing no bytes." },
     { date: '09-30', tag: 'BUILD', title: "ClickHouse merged #3171 — bound parameters instead of concatenated SQL in the JDBC driver." },
     { date: '09-29', tag: 'BUILD', title: "Turso simulator: two PRs on interaction ids and CLI help accuracy." },
     { date: '09-24', tag: 'LEARN', title: "Reading clickhouse-java internals to find where quoting actually breaks." },
